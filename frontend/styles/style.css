@@ -1,0 +1,144 @@
+/* ===========================
+   GLOBAL
+=========================== */
+
+.main {
+    background: #0e1117;
+}
+
+/* ===========================
+   PREDICTION CARD
+=========================== */
+
+.prediction-card{
+
+    background:#1b1f27;
+
+    padding:25px;
+
+    border-radius:18px;
+
+    border:1px solid #2a2f3a;
+
+    margin-bottom:20px;
+
+    box-shadow:0 4px 20px rgba(0,0,0,.25);
+}
+
+.prediction-header{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+}
+
+.prediction-label{
+
+    color:#9aa0aa;
+
+    font-size:14px;
+
+    margin:0;
+}
+
+.prediction-food{
+
+    color:white;
+
+    margin-top:8px;
+
+    font-size:34px;
+}
+
+.prediction-confidence{
+
+    font-size:30px;
+
+    font-weight:bold;
+
+    color:#00d084;
+}
+
+/* ===========================
+   STATUS
+=========================== */
+
+.status-success{
+
+    display:inline-block;
+
+    margin-top:15px;
+
+    padding:8px 14px;
+
+    background:#1e4620;
+
+    color:#7dff9d;
+
+    border-radius:20px;
+
+    font-weight:bold;
+}
+
+.status-warning{
+
+    display:inline-block;
+
+    margin-top:15px;
+
+    padding:8px 14px;
+
+    background:#4b3b00;
+
+    color:#ffd54f;
+
+    border-radius:20px;
+
+    font-weight:bold;
+}
+
+.status-danger{
+
+    display:inline-block;
+
+    margin-top:15px;
+
+    padding:8px 14px;
+
+    background:#4b1d1d;
+
+    color:#ff6b6b;
+
+    border-radius:20px;
+
+    font-weight:bold;
+}
+
+/* ===========================
+   TOP 5
+=========================== */
+
+.top5-row{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    margin-top:12px;
+
+    margin-bottom:5px;
+
+    font-weight:600;
+}
+
+.top5-food{
+
+    color:white;
+}
+
+.top5-confidence{
+
+    color:#00d084;
+}

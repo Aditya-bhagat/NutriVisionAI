@@ -1,0 +1,15 @@
+torch
+torchvision
+torchaudio
+streamlit
+pillow
+opencv-python
+numpy
+pandas
+matplotlib
+plotly
+scikit-learn
+tqdm
+albumentations
+python-dotenv
+sqlite-utils
